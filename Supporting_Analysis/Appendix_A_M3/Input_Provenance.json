@@ -1,0 +1,135 @@
+{
+  "protocol": "Latest manuscript V3 Stage 3 EqWeight",
+  "italy_map_models": [
+    {
+      "model": "Italy_M0",
+      "configuration_sha256": "6ba42da9c95ccca0e69b728527c507fdf6b97515dac3f062a6168f64ee439f3d"
+    },
+    {
+      "model": "Italy_M1",
+      "configuration_sha256": "eac38fe292be79f519b8809a2bc3b9fe840a40c660570dbde9b9c95d32d36062"
+    },
+    {
+      "model": "Italy_M2",
+      "configuration_sha256": "7224c46a96b007980ee980d608c0d2dfefe9d902c114bd1ed368fb2530ae6870"
+    }
+  ],
+  "copied_inputs": [
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/model_config.json",
+      "sha256": "1b734831a8d36f4889f92623878cbc2fc4a2a059c2d089afbc00450939d6bd91"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/stage5_config.json",
+      "sha256": "abab409c98950393c4556371001fc94c69a369bbd9af73ca167ff3d066086605"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/Italy_M0.json",
+      "sha256": "cf9a155e2284b646b902692ae84d57c81c3a6b61ab1d381f94ccfdb6fd1c00ff"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/Italy_M1.json",
+      "sha256": "1f978393a336781709a95adc56b3b8396f3dc873260f992f3ed516a7f5fee3dd"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/Italy_M2.json",
+      "sha256": "861bbb5b4a2c5a8bede8cf931dd5b6c5c0beffd832fec99446c77252b57392c0"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/Malaysia_M0.json",
+      "sha256": "1cb7704763a610099170981b0a6096887fcf070bc28431a31a14b27ca90db6d6"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/Malaysia_M1.json",
+      "sha256": "871a02e8348e5190c3605b76b51685a14fe9c067fe1e92444c1a6427a29af78b"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/Malaysia_M2.json",
+      "sha256": "fea0e5d772db49047ccbbc73ae76ca455dcf90efcec3b288ed0c8659a5b0e3e1"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/config/vendor/sampling_plan.json",
+      "sha256": "9339b45377057fa050c27d0da1bdc42470bf6a7a72095b81908f97a33e2840d1"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/data/italy_IR_98days.csv",
+      "sha256": "a7c0d763da8f933267307beca4536bb231f4b61495c3313933edbbf110f61d75"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/data/sources.json",
+      "sha256": "f7d6ed5605c378bae905e751aa3a1982f678fe8f63413579027493f29c920f66"
+    },
+    {
+      "path": "inputs/eqweight_map/Italy_M0/map/best_map.pt",
+      "sha256": "81e90069acf47824c0d15fe56f1c85cbcd09a28c7fda93c332cb0188b1137d16"
+    },
+    {
+      "path": "inputs/eqweight_map/Italy_M0/map/metrics.json",
+      "sha256": "1c963bd91e30e9a98abb30dfe86a4b4b77b5e0562cd3416ec39e7805630e7cc2"
+    },
+    {
+      "path": "inputs/eqweight_map/Italy_M1/map/best_map.pt",
+      "sha256": "c6b669d83406ed669a1d67a6d7584ed97488ffe518aa8f878d7dd35302078853"
+    },
+    {
+      "path": "inputs/eqweight_map/Italy_M1/map/metrics.json",
+      "sha256": "db3c2a06bede166f82d46ae66cf5b68f3acc7b4a2c08551f662299e2a0901fc5"
+    },
+    {
+      "path": "inputs/eqweight_map/Italy_M2/map/best_map.pt",
+      "sha256": "d747b6acf952b69a3b8359e96a47b9ea1737d36f787dd4b6d4510e0a10579447"
+    },
+    {
+      "path": "inputs/eqweight_map/Italy_M2/map/metrics.json",
+      "sha256": "aa0680581ac96d3e854ad2c8bef5544d9f00cf4acbec9213c245fd44abf627a2"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/__init__.py",
+      "sha256": "0a90f7f137da47389488ad94e4273c35b6526f68c9f9085ff94746e18c7cb900"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/windows.py",
+      "sha256": "f894f20b5d98ca54287f7ff6811404743765a4c2ba5f0726213b94213a01f921"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/__init__.py",
+      "sha256": "102992534ea85bbc872c80a4bd7ea64edcd7757abd07050d88d4118c488fe019"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/common.py",
+      "sha256": "f4f48c603023eb98ea9118cba1c2eeffee82ce8e7ded736339838a88982ed339"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/conditioning.py",
+      "sha256": "ee3d11c2aad716357760fa3972c80e5d17996f09972c4fc3aa1d9d20b428a0f6"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/diagnostics.py",
+      "sha256": "88e00d11ea59626205f2ec25e57a99c5c4543e86b8ca9fdd8cdd010a2fc77b40"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/geometry.py",
+      "sha256": "9c94d5aff07c9f654eb43ebcfc40b43e08d525620baaa0b3fce0879d1fee924d"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/model.py",
+      "sha256": "3cd11a75991d337c087d165c9098eec4612f2c3499f14a9d2da03ae2fe7ba72a"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/sampling.py",
+      "sha256": "f7b2a2aa38e7e275af8b0ecd1e6caea89b13ccfeb5b55a9b4d24a13198007ebd"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/train.py",
+      "sha256": "e6c7bc1e26336709d3ffb7a0b875102c6139b4e7099a2283618a485500915dd1"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/v5_reference.py",
+      "sha256": "c162328eeb5586175d776df5d1ecdd5db0c7ddc91e5ca23dfecb34503ddc2609"
+    },
+    {
+      "path": "../../Revision_Stage3_EqWeight/stage3_eqweight_hpc/src/fix1/workflow.py",
+      "sha256": "4623947ebb4df287bbb09aa6523967bd717cc714fb7c06912a6ebf41f914a67c"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Bytecode and Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Runtime generated outputs (archived reference summaries remain tracked)
+/runs/
+/scratch/
+/validation/
+/Stage1_Synthetic_BPINN_V5/results/
+/Stage2_Cross_Identification/results/
+/Revision_Stage3_EqWeight/stage3_eqweight_hpc/results/
+/Revision_Stage3_EqWeight/stage3_eqweight_hpc/paper_products/
+/Revision_Stage3_EqWeight/stage3_eqweight_hpc/validation/
+/Stage5_Rolling_Probabilistic_Forecasting/official_code_and_config/results/

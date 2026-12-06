@@ -1,0 +1,10 @@
+# Tested reference environment: Python 3.9.23 (compatible with Python 3.9 - 3.11 on Linux x86_64 HPC)
+# CPU-only float64 scientific computing stack (no GPU required)
+numpy==1.26.4
+scipy==1.11.4
+torch==2.5.1
+pyro-ppl==1.9.1
+arviz==0.17.1
+xarray==2024.7.0
+matplotlib==3.8.0
+psutil>=5.9.0

@@ -1,0 +1,7 @@
+{
+  "gamma_reference_per_day": 0.04,
+  "gamma_basis_count": 8,
+  "gamma_log_coefficient_sd": 1.0,
+  "gamma_log_second_difference_sd": 0.75,
+  "pytorch_threads": 1
+}

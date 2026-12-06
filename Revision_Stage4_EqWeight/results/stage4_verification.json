@@ -1,0 +1,7 @@
+{
+  "total_grid_evaluations": 13104000,
+  "max_simplex_error": 5.551115123125783e-16,
+  "min_jacobian_discriminant": 0.012942091629853861,
+  "matignon_sign_mismatches": 0,
+  "all_models_zero_divergences": true
+}

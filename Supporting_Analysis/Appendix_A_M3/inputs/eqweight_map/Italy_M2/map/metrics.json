@@ -1,0 +1,187 @@
+{
+  "name": "Italy_M2",
+  "smoke": false,
+  "best_loss": -1829.51098560389,
+  "loss_terms": {
+    "observation": -1913.2040048437725,
+    "physics": 22.240137378989388,
+    "network_prior": 25.799543757720784,
+    "alpha_prior": 16.63616813601194,
+    "beta_prior": 18.519172574144285,
+    "gate_prior": 0.057458259543184946,
+    "e0_prior": 0.11270359159291343,
+    "noise_prior": 0.32783554187997255
+  },
+  "observation": {
+    "I": {
+      "rmse_normalized": 1.3280431925323651e-05,
+      "rmse_people": 801.03735296985,
+      "mae_normalized": 9.619107016453117e-06,
+      "mae_people": 580.1967937278166,
+      "relative_l2": 0.010876054940355416,
+      "nrmse": 0.007420722888943083,
+      "pearson": 0.9997601808035456,
+      "nll_normalized": -975.7580679639284,
+      "nll_people": 762.0091995145094,
+      "standardized_residual_mean": -0.01897966004581361,
+      "standardized_residual_sd": 0.9988577522905645,
+      "standardized_acf_lag1": 0.4697938473518149,
+      "standardized_acf_lag7": 0.19100009039219004
+    },
+    "R": {
+      "rmse_normalized": 1.6699141312003945e-05,
+      "rmse_people": 1007.2440436165342,
+      "mae_normalized": 1.069212339857418e-05,
+      "mae_people": 644.918047318113,
+      "relative_l2": 0.010650057644931278,
+      "nrmse": 0.005275987468592874,
+      "pearson": 0.9998823335598879,
+      "nll_normalized": -937.4459368798441,
+      "nll_people": 800.3213305985937,
+      "standardized_residual_mean": -0.008581646382881282,
+      "standardized_residual_sd": 1.2915259385378026,
+      "standardized_acf_lag1": -0.01634135409751329,
+      "standardized_acf_lag7": 0.09637855541075951
+    }
+  },
+  "I_by_stage": {
+    "early": {
+      "start": "2020-02-25",
+      "end": "2020-03-28",
+      "n": 33,
+      "rmse_normalized": 7.3372191098887235e-06,
+      "rmse_people": 442.5598961685749,
+      "mae_normalized": 5.135449572199873e-06,
+      "mae_people": 309.75550755853016,
+      "relative_l2": 0.014213582817531302,
+      "nrmse": 0.006344580901003166,
+      "pearson": 0.9998015168170375
+    },
+    "middle": {
+      "start": "2020-03-29",
+      "end": "2020-04-29",
+      "n": 32,
+      "rmse_normalized": 9.368494147985853e-06,
+      "rmse_people": 565.0805482693839,
+      "mae_normalized": 7.640611384810801e-06,
+      "mae_people": 460.85964320855373,
+      "relative_l2": 0.005719378266417279,
+      "nrmse": 0.01643775048053593,
+      "pearson": 0.9985878451599571
+    },
+    "late": {
+      "start": "2020-04-30",
+      "end": "2020-05-31",
+      "n": 32,
+      "rmse_normalized": 1.978219833581762e-05,
+      "rmse_people": 1193.2051517565183,
+      "mae_normalized": 1.6221374387481587e-05,
+      "mae_people": 978.4265206091559,
+      "relative_l2": 0.015829802761570817,
+      "nrmse": 0.020069383922974367,
+      "pearson": 0.997966172983478
+    }
+  },
+  "physical": {
+    "S": {
+      "raw_rmse": 3.0501338558319332e-06,
+      "raw_max_abs": 8.453319843183638e-06,
+      "normalized_residual_rmse": 0.0017819537186461937,
+      "time_weighted_raw_rmse": 3.172970932875545e-06
+    },
+    "E": {
+      "raw_rmse": 1.570980708468606e-06,
+      "raw_max_abs": 4.309783431927542e-06,
+      "normalized_residual_rmse": 0.002832393579646472,
+      "time_weighted_raw_rmse": 1.6341547223994254e-06
+    },
+    "I": {
+      "raw_rmse": 2.5137862976859918e-06,
+      "raw_max_abs": 6.881932040139496e-06,
+      "normalized_residual_rmse": 0.002765913816675731,
+      "time_weighted_raw_rmse": 2.6153178005180114e-06
+    },
+    "R": {
+      "raw_rmse": 4.873686778894166e-06,
+      "raw_max_abs": 1.1610016753881186e-05,
+      "normalized_residual_rmse": 0.004318742336280762,
+      "time_weighted_raw_rmse": 5.07067458473504e-06
+    }
+  },
+  "checks": {
+    "mass_max_abs": 3.3306690738754696e-16,
+    "state_minimum": 1.326323360685879e-07,
+    "state_nonnegative": true,
+    "R_decreases_dense": 0,
+    "R_decreases_daily": 0,
+    "worst_R_change_people": 0.011723797937574762,
+    "initial_IR_error_people": [
+      0.0,
+      0.0
+    ],
+    "initial_SEIR_mass_error": 0.0,
+    "alpha_in_bounds": true,
+    "beta_positive": true,
+    "eta_in_bounds": true
+  },
+  "estimates": {
+    "alpha_constant": null,
+    "alpha_min": 0.851877791685903,
+    "alpha_max": 0.9804109253643086,
+    "alpha_mean": 0.9136864989090482,
+    "alpha_amplitude": 0.12853313367840558,
+    "beta_min": 0.0046394432856725005,
+    "beta_max": 1.1382716738182939,
+    "alpha_coefficients_raw": [
+      2.537376795036681,
+      2.2955449750055967,
+      1.5735902941446425,
+      0.693437641638658,
+      1.0309315259229723,
+      2.12458464817862,
+      2.928851918814849,
+      3.199669837895264
+    ],
+    "beta_coefficients_raw": [
+      0.7520601432657215,
+      0.3941316186591586,
+      0.006202523021622776,
+      -0.33287092785691264,
+      -0.49968529797973993,
+      -0.9339108070159727,
+      -1.5279790407583986,
+      -2.0625892678696722,
+      -2.4015793360586817,
+      -2.6143417169688883,
+      -2.8967092462952513,
+      -3.357166542192653,
+      -4.005034648812761,
+      -4.754995082536742,
+      -5.240014840544187,
+      -5.403067545847844,
+      -5.33946140782454,
+      -5.20519342452212,
+      -5.09393787439757,
+      -5.054472150271049
+    ],
+    "E0_normalized": 9.32190590548288e-06,
+    "E0_people": 562.2704798420958,
+    "eta_I": 0.01167651263743681,
+    "eta_R": 0.028183866619457817
+  },
+  "optimization": {
+    "adam_steps": 19000,
+    "lbfgs_steps": 6000,
+    "best_step": 25000,
+    "elapsed_seconds": 547.5970445927233,
+    "termination": "max_iterations",
+    "converged": false,
+    "final_grad_inf": 4.039637887893328,
+    "final_grad_l2": 17.3827583836668,
+    "lbfgs_function_evaluations": 12412,
+    "lbfgs_internal_iterations": 6000
+  },
+  "scored_days": 97,
+  "observation_nll_normalized": -1913.2040048437725,
+  "observation_nll_people": 1562.3305301131031
+}

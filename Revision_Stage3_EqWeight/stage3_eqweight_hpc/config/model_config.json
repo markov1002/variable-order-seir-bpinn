@@ -1,0 +1,28 @@
+{
+  "protocol": "stage5-eqweight-cox-de-boor-v1",
+  "adam_schedule": [[11000, 0.002], [8000, 0.0005]],
+  "lbfgs_max": 6000,
+  "chains": 4,
+  "warmup": 1500,
+  "samples": 2000,
+  "target_accept": 0.92,
+  "max_tree_depth": 10,
+  "beta_min": 6,
+  "alpha_min": 5,
+  "beta_ridge_sd": 1.6,
+  "tau_bound_beta": 0.40,
+  "alpha_center": 0.85,
+  "alpha_level_sd": 1.8,
+  "alpha_dev_sd": 0.85,
+  "tau_bound_alpha": 0.30,
+  "step_days": 0.25,
+  "trend_days": 7,
+  "damping_days": 7,
+  "max_innovation_origins": 28,
+  "smoke": {
+    "warmup": 12,
+    "samples": 8,
+    "max_tree_depth": 4,
+    "laplace_draws": 32
+  }
+}

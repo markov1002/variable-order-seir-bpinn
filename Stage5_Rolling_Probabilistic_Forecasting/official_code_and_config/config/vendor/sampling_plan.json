@@ -1,0 +1,39 @@
+{
+  "sampler": {
+    "chains": 4,
+    "warmup": 1500,
+    "samples": 2000,
+    "target_accept": 0.92,
+    "max_tree_depth": 10,
+    "adapt_mass_matrix": false,
+    "adapt_step_size": true,
+    "dtype": "float64",
+    "threads": 1,
+    "initialization_scale": 0.05,
+    "seeds": [11, 22, 33, 44],
+    "save_every": 100
+  },
+  "escalations": [
+    {
+      "warmup": 2500,
+      "samples": 3200,
+      "target_accept": 0.975,
+      "max_tree_depth": 10,
+      "seeds": [101, 202, 303, 404]
+    },
+    {
+      "warmup": 3000,
+      "samples": 4000,
+      "target_accept": 0.99,
+      "max_tree_depth": 12,
+      "seeds": [1001, 2002, 3003, 4004]
+    }
+  ],
+  "polish": {
+    "candidate": 1500,
+    "maximum": 5000,
+    "tolerance_grad": 1e-8,
+    "tolerance_change": 1e-12,
+    "quality_grad_l2": 0.001
+  }
+}

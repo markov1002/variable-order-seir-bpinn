@@ -1,0 +1,122 @@
+{
+  "formal_eqweight": {
+    "name": "Italy_M0",
+    "country": "Italy",
+    "model": "M0",
+    "data": "data/italy_IR_98days.csv",
+    "data_sha256": "f86052fff379c0d83f777785570f46673990a531ffb5a839af3742339af498da",
+    "start": "2020-02-24",
+    "end": "2020-05-31",
+    "n_obs": 98,
+    "T": 97,
+    "N": 60317116,
+    "obs": "IR",
+    "e0_mode": "learn",
+    "t0_days": 1.0,
+    "dtype": "float64",
+    "device": "cpu",
+    "sigma": 0.166557704,
+    "gamma": 0.04,
+    "seed": 31001,
+    "width_u": 32,
+    "depth_u": 2,
+    "spline_degree": 3,
+    "col_h": 0.25,
+    "col_tg": 2.0,
+    "col_ng": 40,
+    "col_r": 2.0,
+    "n_alpha_basis": 0,
+    "n_beta_basis": 20,
+    "tau_alpha": 0.5,
+    "tau_beta": 1.0,
+    "spline_ridge_sd": 3.0,
+    "alpha_lo": 0.5,
+    "alpha_hi": 1.0,
+    "alpha_init": 0.8,
+    "beta_init": 0.3,
+    "gate_initial": 0.8,
+    "p_lo": 0.3,
+    "p_hi": 1.5,
+    "p_prior_sd": 2.0,
+    "e0_max_times_I0": 100.0,
+    "e0_init_ratio": 1.0,
+    "e0_prior_sd": 2.0,
+    "noise_floor_people": [
+      14.866068747318506,
+      2.8284271247461903
+    ],
+    "eta_min": 1e-05,
+    "eta_max": 0.3,
+    "eta_initial": 0.03,
+    "eta_raw_sd": 1.25,
+    "phys_floor": 0.005,
+    "sigma_f": 0.05,
+    "w_phys": 40.0,
+    "w_reg": 0.1,
+    "adam_schedule": [
+      [
+        11000,
+        0.002
+      ],
+      [
+        8000,
+        0.0005
+      ]
+    ],
+    "lbfgs_max": 6000,
+    "lbfgs_history": 100,
+    "tolerance_grad": 1e-07,
+    "tolerance_change": 1e-10,
+    "checkpoint_every": 100,
+    "protocol": "stage5-eqweight-cox-de-boor-v1",
+    "beta_ridge_sd": 1.6,
+    "tau_bound_beta": 0.4,
+    "alpha_center": 0.85,
+    "alpha_level_sd": 1.8,
+    "alpha_dev_sd": 0.85,
+    "tau_bound_alpha": 0.3
+  },
+  "extension": {
+    "gamma_reference_per_day": 0.04,
+    "gamma_basis_count": 8,
+    "gamma_log_coefficient_sd": 1.0,
+    "gamma_log_second_difference_sd": 0.75,
+    "pytorch_threads": 1
+  },
+  "model_name": "Italy_M3",
+  "gamma_basis": "positive cubic B-spline with gamma coefficients = gamma_reference * exp(g)",
+  "initialization": "official Stage 3 EqWeight Italy_M0 best_map.pt plus eight zeros",
+  "initializer_sha256": "81e90069acf47824c0d15fe56f1c85cbcd09a28c7fda93c332cb0188b1137d16",
+  "formal_m0_configuration_sha256": "6ba42da9c95ccca0e69b728527c507fdf6b97515dac3f062a6168f64ee439f3d",
+  "theta_layout": {
+    "u": [
+      0,
+      1252
+    ],
+    "p": [
+      1252,
+      1253
+    ],
+    "b": [
+      1253,
+      1273
+    ],
+    "e0": [
+      1273,
+      1274
+    ],
+    "eta": [
+      1274,
+      1276
+    ],
+    "g": [
+      1276,
+      1284
+    ]
+  },
+  "dtype": "float64",
+  "device": "cpu",
+  "seed": 31001,
+  "local_torch_version": "2.5.1",
+  "numpy_version": "1.26.4"
+}

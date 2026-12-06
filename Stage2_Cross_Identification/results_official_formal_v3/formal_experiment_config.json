@@ -1,0 +1,112 @@
+{
+  "original_config": {
+    "population": 1000000,
+    "reference_days": 1.0,
+    "end": 120.0,
+    "sigma": 0.1923076923076923,
+    "gamma": 0.14285714285714285,
+    "initial": [
+      0.9992,
+      0.0005,
+      0.0003,
+      0.0
+    ],
+    "physics_step": 0.25,
+    "generation_steps": [
+      0.02,
+      0.01,
+      0.005
+    ],
+    "generation_standardized_rmse_limit": 0.1,
+    "ode_rtol": 1e-10,
+    "ode_atol": 1e-12,
+    "noise": 0.01,
+    "observation_floor": 0.0001,
+    "data_seed": 2024,
+    "training_seed": 0,
+    "network_width": 32,
+    "gate_bounds": [
+      0.3,
+      1.5
+    ],
+    "gate_initial": 1.0,
+    "spline_degree": 3,
+    "beta_coefficients": 20,
+    "alpha_coefficients": 8,
+    "beta_floor": 1e-06,
+    "beta_initial": 0.3,
+    "alpha_bounds": [
+      0.5,
+      0.999999
+    ],
+    "alpha_initial": 0.8,
+    "physics_weight": 40.0,
+    "residual_reference": 0.01,
+    "sigma_f": 0.05,
+    "reg_weight": 0.001,
+    "beta_smooth_scale": 1.0,
+    "alpha_smooth_scale": 0.5,
+    "adam_schedule": [
+      [
+        11000,
+        0.002
+      ],
+      [
+        8000,
+        0.0005
+      ]
+    ],
+    "lbfgs": {
+      "max_iter": 2000,
+      "history_size": 100,
+      "line_search": "strong_wolfe",
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 1e-10
+    },
+    "log_every": 100,
+    "checkpoint_every": 500
+  },
+  "original_config_sha256": "25ce296e003121de1a05e95a17430f43c25b55c8ad290bbcd8c090ff336d1f3f",
+  "original_training_source_sha256": "bfb4a6b641ae646cd2a95e2153741be037bd68aa9450cecb4750272d9f921fd3",
+  "adapter_sha256": "29e89289737ca4edddb8e9295287f4f02b8c615c5fc3b12d91198c3c42cc120f",
+  "repeats": {
+    "repeat1": {
+      "data_seed": 2025,
+      "training_seed": 1,
+      "alpha_initial": 0.75
+    },
+    "repeat2": {
+      "data_seed": 2026,
+      "training_seed": 2,
+      "alpha_initial": 0.75
+    },
+    "repeat3": {
+      "data_seed": 2027,
+      "training_seed": 3,
+      "alpha_initial": 0.75
+    }
+  },
+  "control": {
+    "data_seed": 2024,
+    "training_seed": 0,
+    "operator": "backward_difference",
+    "alpha_fixed": 1
+  },
+  "lbfgs_first_max": 2000,
+  "lbfgs_final_cumulative_max": 10000,
+  "milestones": [
+    2000,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "dtype": "float64",
+  "device": "cpu",
+  "threads_per_worker": 1,
+  "ic_score_samples": 240,
+  "ic_exclude_exact_initial_day": true,
+  "plateau_relative_change": 0.0001,
+  "drift_alpha_rms": 0.001,
+  "drift_beta_relative_rms": 0.01
+}

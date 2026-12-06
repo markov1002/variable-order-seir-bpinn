@@ -1,0 +1,80 @@
+{
+  "repeat": "repeat3",
+  "config": {
+    "population": 1000000,
+    "reference_days": 1.0,
+    "end": 120.0,
+    "sigma": 0.1923076923076923,
+    "gamma": 0.14285714285714285,
+    "initial": [
+      0.9992,
+      0.0005,
+      0.0003,
+      0.0
+    ],
+    "physics_step": 0.25,
+    "generation_steps": [
+      0.02,
+      0.01,
+      0.005
+    ],
+    "generation_standardized_rmse_limit": 0.1,
+    "ode_rtol": 1e-10,
+    "ode_atol": 1e-12,
+    "noise": 0.01,
+    "observation_floor": 0.0001,
+    "data_seed": 2027,
+    "training_seed": 3,
+    "network_width": 32,
+    "gate_bounds": [
+      0.3,
+      1.5
+    ],
+    "gate_initial": 1.0,
+    "spline_degree": 3,
+    "beta_coefficients": 20,
+    "alpha_coefficients": 8,
+    "beta_floor": 1e-06,
+    "beta_initial": 0.3,
+    "alpha_bounds": [
+      0.5,
+      0.999999
+    ],
+    "alpha_initial": 0.75,
+    "physics_weight": 40.0,
+    "residual_reference": 0.01,
+    "sigma_f": 0.05,
+    "reg_weight": 0.001,
+    "beta_smooth_scale": 1.0,
+    "alpha_smooth_scale": 0.5,
+    "adam_schedule": [
+      [
+        11000,
+        0.002
+      ],
+      [
+        8000,
+        0.0005
+      ]
+    ],
+    "lbfgs": {
+      "max_iter": 2000,
+      "history_size": 100,
+      "line_search": "strong_wolfe",
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 1e-10
+    },
+    "log_every": 100,
+    "checkpoint_every": 500
+  },
+  "config_sha256": "701cb148e9d31bd7e57802d4c39dfe3d5a3bf4466943b449f1f1a8281383c652",
+  "initial_sha256": "659fdd95760c412837210394168b3c03f1de4259e661484eff198f14fc782547",
+  "I_sha256": "c9ee48ec6337c13355c68ff349db6a54b2475b298e39c0402bd2f9824a9dae63",
+  "IR_observation_file": "Stage2_Cross_Identification/results/cross_identification_formal_v3/B_formal_repeats/repeat3/observations/D2.npz",
+  "IR_final_predictions": "Stage2_Cross_Identification/results/cross_identification_formal_v3/B_formal_repeats/repeat3/D2_M2/predictions.npz",
+  "IR_diagnostics_file": "Stage2_Cross_Identification/results/cross_identification_formal_v3/B_formal_repeats/repeat3/D2_M2/diagnostics.json",
+  "objective_difference_at_initial": 587844.8556633472,
+  "common_I_weight": 0.5,
+  "physical_scale": 0.0005,
+  "final_lbfgs_budget": 10000
+}

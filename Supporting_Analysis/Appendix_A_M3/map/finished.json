@@ -1,0 +1,14 @@
+{
+  "adam_steps": 19000,
+  "lbfgs_steps": 6000,
+  "best_step": 25000,
+  "elapsed_seconds": 490.125,
+  "termination": "max_iterations",
+  "converged": false,
+  "final_grad_inf": 6.511001949038867,
+  "final_grad_l2": 28.06266408493393,
+  "best_grad_inf": 6.511001949038867,
+  "best_grad_l2": 28.06266408493393,
+  "lbfgs_function_evaluations": 12370,
+  "lbfgs_internal_iterations": 6000
+}

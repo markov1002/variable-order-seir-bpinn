@@ -1,0 +1,68 @@
+{
+  "Italy": {
+    "original_workspace_path": "italy_seir_hpc_final_v3_fix1/data/official_national_frozen.csv",
+    "original_sha256": "30f6a1bd3aa3d99d9072af0e9be8ab23c7cab78e09651e1017b37ae0b97a050b",
+    "derived_sha256": "a7c0d763da8f933267307beca4536bb231f4b61495c3313933edbbf110f61d75",
+    "first": [
+      "2020-02-24",
+      221,
+      8
+    ],
+    "last": [
+      "2020-05-31",
+      42097,
+      190922
+    ],
+    "I_peak": [
+      "2020-04-19",
+      108257,
+      70715
+    ],
+    "observations": 98,
+    "elapsed_days": 97,
+    "R_decrease_days": 0,
+    "removal_over_previous_I_weighted": 0.030991838169859183,
+    "removal_over_previous_I_median": 0.030091373559873243,
+    "historical_split": {
+      "train_start": "2020-02-24",
+      "train_end": "2020-05-17",
+      "train_rows": 84,
+      "test_start": "2020-05-18",
+      "test_end": "2020-05-31",
+      "test_rows": 14,
+      "protocol_sha256": "11c0cf1db72d49e0b6cabb42cea9ffdc77e34b55d023e706b70e9aa6f1c59d72"
+    },
+    "source": "https://github.com/pcm-dpc/COVID-19/tree/master/dati-andamento-nazionale",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "Malaysia": {
+    "original_workspace_path": "malaysia_covid19_IR_data/data/windows/recommended_window.csv",
+    "original_sha256": "abdfc9c5df51e84033e8b6473ad5ef851cfb844a1b53b1ddda5a1a35ec17d1eb",
+    "derived_sha256": "76ce72b3793c90477a5fcce7d1f5754fa8426cc3d3ae52663ae048eb9ec65a35",
+    "first": [
+      "2020-09-01",
+      152,
+      9202
+    ],
+    "last": [
+      "2021-02-23",
+      30471,
+      257758
+    ],
+    "I_peak": [
+      "2021-02-10",
+      52187,
+      199417
+    ],
+    "observations": 176,
+    "elapsed_days": 175,
+    "R_decrease_days": 0,
+    "removal_over_previous_I_weighted": 0.07965231346650806,
+    "removal_over_previous_I_median": 0.06971215625803136,
+    "import_share_all": 0.003155377228933375,
+    "import_share_first14": 0.10891089108910891,
+    "source": "https://github.com/MoH-Malaysia/covid19-public/tree/39c1388822b410fffd5e0e9fda4008ffae834cfe/epidemic",
+    "license": "https://www.wipers.gov.my/wp-content/uploads/2021/07/PABil_1-2015-_DTSA.pdf",
+    "population": "https://open.dosm.gov.my/data-catalogue/population_malaysia"
+  }
+}

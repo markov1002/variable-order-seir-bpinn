@@ -1,0 +1,21 @@
+{
+  "moh_git_ref": "39c1388822b410fffd5e0e9fda4008ffae834cfe",
+  "raw": {
+    "dpc-italy.csv": {
+      "url": "https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-andamento-nazionale/dpc-covid19-ita-andamento-nazionale.csv",
+      "sha256": "30f6a1bd3aa3d99d9072af0e9be8ab23c7cab78e09651e1017b37ae0b97a050b"
+    },
+    "cases_malaysia.csv": {
+      "url": "https://raw.githubusercontent.com/MoH-Malaysia/covid19-public/39c1388822b410fffd5e0e9fda4008ffae834cfe/epidemic/cases_malaysia.csv",
+      "sha256": "9e1399e6d176782fba2236404ec22729a317074b974c0e326232b3b6cd718aaf"
+    },
+    "deaths_malaysia.csv": {
+      "url": "https://raw.githubusercontent.com/MoH-Malaysia/covid19-public/39c1388822b410fffd5e0e9fda4008ffae834cfe/epidemic/deaths_malaysia.csv",
+      "sha256": "64f0ef3f588a7cef9c8909ac92f018eb949905b3a184632414eb1cea39d487c0"
+    }
+  },
+  "frozen": {
+    "italy_IR_98days.csv": "a7c0d763da8f933267307beca4536bb231f4b61495c3313933edbbf110f61d75",
+    "malaysia_IR_176days.csv": "76ce72b3793c90477a5fcce7d1f5754fa8426cc3d3ae52663ae048eb9ec65a35"
+  }
+}

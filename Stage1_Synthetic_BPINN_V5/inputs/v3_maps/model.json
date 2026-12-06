@@ -1,0 +1,82 @@
+{
+  "model": {
+    "data_seed": 2024,
+    "N": 1000000.0,
+    "E0": 500.0,
+    "I0": 300.0,
+    "T": 120,
+    "sigma": 0.1923076923076923,
+    "gamma": 0.14285714285714285,
+    "alpha_profile": "tanh",
+    "noise_frac": 0.01,
+    "noise_floor": 0.0001,
+    "gen_h": 0.01,
+    "gen_tg": 1.0,
+    "gen_ng": 100,
+    "gen_r": 2.0,
+    "gen_corr": 4,
+    "obs": "IR",
+    "ic_source": "true",
+    "e0_mode": "known",
+    "e0_init_ratio": 1.0,
+    "e0_prior_sd": 2.0,
+    "col_h": 0.25,
+    "col_tg": 2.0,
+    "col_ng": 40,
+    "col_r": 2.0,
+    "width_u": 32,
+    "depth_u": 2,
+    "n_alpha_basis": 8,
+    "n_beta_basis": 20,
+    "tau_alpha": 0.5,
+    "tau_beta": 1.0,
+    "alpha_lo": 0.5,
+    "alpha_hi": 1.0,
+    "alpha_init": 0.8,
+    "beta_init": 0.3,
+    "p_lo": 0.3,
+    "p_hi": 1.5,
+    "sigma_f": 0.05,
+    "w_phys": 40.0,
+    "phys_floor": 0.005,
+    "w_reg": 0.001,
+    "spline_ridge_sd": 3.0,
+    "p_prior_sd": 2.0
+  },
+  "data_sha256": "0f0dbd7aa5793b35fe5c9f0b0eef582216cc968aed237c45cb3a33ca35e6ef47",
+  "map_neg_log_post": {
+    "0": 110.81404271972066,
+    "1": 110.58938660504528
+  },
+  "file_sha256": {
+    "data.npz": "4da7c44fee59b0c0867b591b8fd7bdd65b1cc431307c8785b897f3310da1050c",
+    "map_seed0.npz": "8c84dbeafb4879922a4fd236aff4e6643dab24574cc6da95464ed4bdcc461b71",
+    "map_seed0_metrics.json": "9455d57caf974d79fe519e2fe56972abfdcfd03c10da9c3ce0b3bcdae5d5f00a",
+    "map_seed1.npz": "e26ada4a822b650f741c840c64187d810a4fdc76d39a9895e84f39f46bf15c81",
+    "map_seed1_metrics.json": "f0124eedbf3ba41eed46cad775eb6d042fe2d5c91822c44075f9a3a1e3bdc206"
+  },
+  "origins": {
+    "data.npz": "results_spline_bpinn_v2_pilot1/data.npz",
+    "map_seed0.npz": "results_spline_bpinn_v2_pilot1/map/seed_0.npz",
+    "map_seed0_metrics.json": "results_spline_bpinn_v2_pilot1/map/seed_0_metrics.json",
+    "map_seed1.npz": "results_spline_bpinn_v2_pilot1/map/seed_1.npz",
+    "map_seed1_metrics.json": "results_spline_bpinn_v2_pilot1/map/seed_1_metrics.json"
+  },
+  "reference_seed": 1,
+  "float_precision": "float64",
+  "historical_C_arrays_bitwise_equal": true,
+  "formal": {
+    "seeds": [
+      0,
+      1
+    ],
+    "warmup": 1000,
+    "samples": 300,
+    "max_tree_depth": 9,
+    "target_accept": 0.9,
+    "save_every": 25,
+    "thinning": null,
+    "mass_matrix": "adaptive_diagonal",
+    "step_size": "adaptive"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "config_sha256": "25ce296e003121de1a05e95a17430f43c25b55c8ad290bbcd8c090ff336d1f3f",
+  "files": {
+    "training/D0.npz": "9c9dbab32ee97d59bf672e7ec14e5ced2ebdd4dc43fde591895be3571fc5e7e5",
+    "evaluation/D0.npz": "b3238648ee5b42fb62dda6afebbf3481a0e50dbca756912528132156691fbb9e",
+    "training/D1.npz": "f28bb489358d1a31c844abea486aa2cc36c72be746d0a383a7ea2f3b6338490f",
+    "evaluation/D1.npz": "ecde599b5539260f874ba13e21c49ef3735957cb2488c93aa48fff3b2c4150d1",
+    "training/D2.npz": "68bdcb428f95f4622995d2cc0e105cfdf5d75134cc05d30a383996766116967b",
+    "evaluation/D2.npz": "8a96821fd2657f7443f69b300ea970ceaa311f364101c510db80324864bb47de"
+  },
+  "validation": [
+    {
+      "data": "D0",
+      "step": 0.01,
+      "previous_step": null,
+      "min_state": 0.0,
+      "max_mass_error": 2.220446049250313e-16,
+      "implicit_equation_max_abs": null,
+      "accepted": true
+    },
+    {
+      "data": "D1",
+      "step": 0.02,
+      "previous_step": null,
+      "min_state": 0.0,
+      "max_mass_error": 1.6653345369377348e-15,
+      "implicit_equation_max_abs": 2.727418985104535e-15,
+      "accepted": false
+    },
+    {
+      "data": "D1",
+      "step": 0.01,
+      "previous_step": 0.02,
+      "min_state": 0.0,
+      "max_mass_error": 1.2212453270876722e-15,
+      "implicit_equation_max_abs": 4.789571517171964e-15,
+      "standardized_i_rmse": 0.010739675372311217,
+      "standardized_r_rmse": 0.02358972934898738,
+      "accepted": true
+    },
+    {
+      "data": "D2",
+      "step": 0.02,
+      "previous_step": null,
+      "min_state": 0.0,
+      "max_mass_error": 1.7763568394002505e-15,
+      "implicit_equation_max_abs": 4.104301534052501e-15,
+      "accepted": false
+    },
+    {
+      "data": "D2",
+      "step": 0.01,
+      "previous_step": 0.02,
+      "min_state": 0.0,
+      "max_mass_error": 2.6645352591003757e-15,
+      "implicit_equation_max_abs": 7.750744490664374e-15,
+      "standardized_i_rmse": 0.06177084014178673,
+      "standardized_r_rmse": 0.07444175908463103,
+      "accepted": true
+    }
+  ]
+}

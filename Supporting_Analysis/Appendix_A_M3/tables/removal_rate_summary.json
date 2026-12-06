@@ -1,0 +1,40 @@
+{
+  "scored_days": 97,
+  "span_days": 97.0,
+  "n_collocation_intervals": 420,
+  "explicit_M3_ode_max_residual_difference": 1.1858461261560205e-20,
+  "gamma_M3": {
+    "min": 0.022655270139978465,
+    "max": 0.06298491638033288,
+    "time_mean": 0.03401604606196455,
+    "median": 0.03467809394917052
+  },
+  "reciprocal_gamma_days": {
+    "min": 15.876817140813912,
+    "max": 44.13984003816211,
+    "time_mean": 31.239255045149005,
+    "median": 28.836648330953594
+  },
+  "empirical_7day": {
+    "n": 91,
+    "min": 0.021770955854620026,
+    "max": 0.05097494121773471,
+    "mean": 0.032403839078967905,
+    "median": 0.0326418522812297,
+    "corr_gamma_on_end_day": 0.8758298154090187
+  },
+  "shape": {
+    "alpha_gamma_uniform_pearson": 0.9094985154897861,
+    "alpha_gamma_daily_pearson": 0.9038589168847356,
+    "alpha_M2_start": 0.9633604429436775,
+    "alpha_M2_end": 0.9804109253643086,
+    "alpha_M2_min": 0.851877791685903,
+    "alpha_M2_min_day": 43.25,
+    "gamma_M3_start": 0.03464175350472375,
+    "gamma_M3_end": 0.06298491638033288,
+    "gamma_M3_min_day": 46.75,
+    "gamma_M3_max_day": 97.0,
+    "gamma_M3_min_on_formal_grid": 0.022655270139978465,
+    "gamma_M3_max_on_formal_grid": 0.06298491638033288
+  }
+}

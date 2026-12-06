@@ -1,0 +1,16 @@
+name: stage5_eqweight_bpinn
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.9
+  - numpy=1.26.4
+  - scipy=1.11.4
+  - matplotlib=3.8.0
+  - psutil>=5.9.0
+  - pip
+  - pip:
+      - torch==2.5.1
+      - pyro-ppl==1.9.1
+      - arviz==0.17.1
+      - xarray==2024.7.0

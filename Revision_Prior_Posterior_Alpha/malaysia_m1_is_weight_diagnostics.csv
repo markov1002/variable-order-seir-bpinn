@@ -1,0 +1,6 @@
+prior_specification,prior_prob_alpha_gt_098,raw_is_mean,psis_smoothed_mean,raw_is_q025,raw_is_q975,post_prob_alpha_gt_098_pct,kish_ess,ess_ratio_pct,max_single_weight_pct,top10_weights_share_pct,top1pct_80draws_share_pct,psis_pareto_k,credibility_assessment
+"Baseline EqWeight (center=0.85, sd=1.8)",0.09747,0.99173,0.99173,0.98111,0.99895,98.41,8000.0,100.0,0.0125,0.125,1.0,0.0,"RELIABLE (k < 0.5, bounded ratio)"
+"Tighter boundary tail (center=0.85, sd=1.1)",0.01699,0.98764,0.98764,0.97736,0.99575,93.95,4584.0,57.3,0.0656,0.597,4.025,-0.0982,"RELIABLE (k < 0.5, bounded ratio)"
+"Lower center & tighter tail (center=0.75, sd=1.1)",0.00194,0.98634,0.98634,0.97607,0.99464,90.51,3304.5,41.31,0.1261,1.077,6.522,-0.005,"RELIABLE (k < 0.5, bounded ratio)"
+"Symmetric center (center=0.75, sd=1.5)",0.01706,0.98938,0.98938,0.97904,0.99737,96.44,6428.1,80.35,0.0342,0.322,2.319,-0.1227,"RELIABLE (k < 0.5, bounded ratio)"
+"Uniform(0.5, 1.0) flat native prior",0.04,0.99281,0.99265,0.98134,0.99996,98.53,1091.4,13.64,2.4481,5.723,9.364,0.7739,HEAVY_TAILED_DIAGNOSTIC_ONLY (k > 0.7)

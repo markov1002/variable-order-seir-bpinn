@@ -1,0 +1,86 @@
+{
+  "repeat": "repeat2",
+  "model": "M2",
+  "baseline": "Stage2_Cross_Identification/results/cross_identification_formal_v3/B_formal_repeats/repeat2/D2_M2",
+  "data_seed": 2026,
+  "train_seed": 2,
+  "epsilon_sha256": "8f9e1c79a2f690c4810ce443d8dc9c68fe76fa0f2db8170c9b0a0a3bbb453287",
+  "baseline_obs": "Stage2_Cross_Identification/results/cross_identification_formal_v3/B_formal_repeats/repeat2/observations/D2.npz",
+  "observation": "Revision_Noise_Robustness/observations/repeat2/D2.npz",
+  "observation_sha256": "fa0185c2a51f872fa96bf42464c16183a3821ee425230d9645d49b3e9663b419",
+  "initial_sha256_new": "26a060df12c3644d507dc53423c8b0f3428e223cf97b6a01cbaab455dfea8157",
+  "original_initial_sha256": "26a060df12c3644d507dc53423c8b0f3428e223cf97b6a01cbaab455dfea8157",
+  "config": {
+    "population": 1000000,
+    "reference_days": 1.0,
+    "end": 120.0,
+    "sigma": 0.1923076923076923,
+    "gamma": 0.14285714285714285,
+    "initial": [
+      0.9992,
+      0.0005,
+      0.0003,
+      0.0
+    ],
+    "physics_step": 0.25,
+    "generation_steps": [
+      0.02,
+      0.01,
+      0.005
+    ],
+    "generation_standardized_rmse_limit": 0.1,
+    "ode_rtol": 1e-10,
+    "ode_atol": 1e-12,
+    "noise": 0.03,
+    "observation_floor": 0.0001,
+    "data_seed": 2026,
+    "training_seed": 2,
+    "network_width": 32,
+    "gate_bounds": [
+      0.3,
+      1.5
+    ],
+    "gate_initial": 1.0,
+    "spline_degree": 3,
+    "beta_coefficients": 20,
+    "alpha_coefficients": 8,
+    "beta_floor": 1e-06,
+    "beta_initial": 0.3,
+    "alpha_bounds": [
+      0.5,
+      0.999999
+    ],
+    "alpha_initial": 0.75,
+    "physics_weight": 40.0,
+    "residual_reference": 0.01,
+    "sigma_f": 0.05,
+    "reg_weight": 0.001,
+    "beta_smooth_scale": 1.0,
+    "alpha_smooth_scale": 0.5,
+    "adam_schedule": [
+      [
+        11000,
+        0.002
+      ],
+      [
+        8000,
+        0.0005
+      ]
+    ],
+    "lbfgs": {
+      "max_iter": 2000,
+      "history_size": 100,
+      "line_search": "strong_wolfe",
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 1e-10
+    },
+    "log_every": 100,
+    "checkpoint_every": 500
+  },
+  "config_changes": {
+    "noise": 0.03
+  },
+  "parameter_count": 1281,
+  "budget": 10000,
+  "n_physics": 480
+}
